@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+
+# C++ build output
+build/
+cmake-build-*/
+*.o
+*.a
+*.so
+*.dylib
+
+# Market data is downloaded by the scripts in this repo, never committed
+DATA/
+results_run/
+out/
+*.gz
+*.zip
+*.parquet
+*.bin
+
+# Secrets and local settings
+.env
+kaggle.json
+*.pem
+
+# OS and editor files
+.DS_Store
+.idea/
+.vscode/
